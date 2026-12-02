@@ -2,44 +2,30 @@
 > Week 4 Black-Box Penetration Testing Project | Networkwalks Cybersecurity Internship | B084
 
 
-# PENETRATION TESTING REPORT — MEDIROZA GENERAL HOSPITAL
+# PENETRATION TESTING REPORT — MEDIROZA HOSPITAL
 
-A comprehensive black-box penetration testing report detailing findings across initial access, offline password cracking, sensitive data exposure, and remediation strategies for healthcare infrastructure.
-
-<div align="center">
-
-![Project](https://img.shields.io/badge/PROJECT-PENETRATION%20TESTING-8A2BE2?style=for-the-badge&labelColor=555555)
-![Targets](https://img.shields.io/badge/TARGETS-MEDIROZA%20HOSPITAL-A52A2A?style=for-the-badge&labelColor=555555)
-![OS](https://img.shields.io/badge/OS-KALI%20LINUX%20%2F%20LITESPEED-008000?style=for-the-badge&labelColor=555555)
-![Toolkit](https://img.shields.io/badge/TOOLKIT-GOBUSTER%20%2F%20PDFCRACK%20%2F%20EXIFTOOL-0066CC?style=for-the-badge&labelColor=555555)
-![Skill](https://img.shields.io/badge/SKILL-RECON%20%2F%20CRACKING%20%2F%20REPORTING-CC0000?style=for-the-badge&labelColor=555555)
-![Internship](https://img.shields.io/badge/INTERNSHIP-NETWORKWALKS%20B083-556B2F?style=for-the-badge&labelColor=555555)
-![GitHub](https://img.shields.io/badge/GITHUB-RUTUJA--MEDHEKAR-333333?style=for-the-badge&labelColor=555555)
-![Author](https://img.shields.io/badge/AUTHOR-RUTUJA%20MEDHEKAR-8A2BE2?style=for-the-badge&labelColor=555555)
-
-</div>
-
----
+A detailed black-box penetration testing report covering the key findings, including initial access, offline password recovery, exposure of sensitive data, and recommended security measures to strengthen healthcare infrastructure.
 
 
 ⚠️ Disclaimer
 
-This project was performed strictly as part of an authorized cybersecurity training engagement under the Networkwalks Cybersecurity Internship program.
+This project was carried out as part of my cybersecurity training with the Networkwalks Cybersecurity Internship program.
 
-All testing activities were conducted only against the designated training target, Mediroza General Hospital, within the permitted educational environment.
+All testing activities were performed on the approved training target, Mediroza General Hospital, strictly within the scope of the authorized learning environment.
 
-The techniques, tools, commands, and methodologies demonstrated in this repository must never be used against systems, websites, networks, applications, or data without explicit authorization from the owner.
+The tools, commands, and techniques shared in this repository are intended for learning and educational purposes only. They should never be used to test or access any website, network, application, system, or data without the owner's clear permission.
 
-Sensitive information discovered during the assessment has been redacted or excluded from this public repository wherever appropriate. Only information required for educational documentation and assessment purposes is included.
-
+I have also taken steps to protect sensitive information by removing or hiding confidential details discovered during the assessment. Only information relevant to the project, its findings, and the knowledge gained has been included in this public repository.
 ---
 
 
 🎯 Project Overview
 
-This project documents a full black-box penetration testing assessment conducted against the simulated Mediroza General Hospital environment as part of Week 4 of the Networkwalks Cybersecurity Internship — Batch B083.
+This project presents a detailed black-box penetration testing assessment carried out on the simulated Mediroza General Hospital environment as part of Week 4 of the Networkwalks Cybersecurity Internship (Batch B084).
 
-The assessment was performed in a controlled and authorized training environment and followed a structured penetration-testing methodology covering reconnaissance, enumeration, initial access, data security testing, critical exposure analysis, and professional security reporting.
+The exercise was conducted in a controlled and authorized training environment, following a structured penetration testing approach. It covered several stages of the assessment, including reconnaissance, enumeration, initial access, data security testing, analysis of critical security exposures, and the preparation of a professional penetration testing report.
+
+The project highlights the practical skills gained during the exercise, the security issues identified, and recommendations for improving the overall security of healthcare systems.
 
 The engagement was completed across four milestones:
 
@@ -49,52 +35,6 @@ The engagement was completed across four milestones:
 | M2 – Data Extraction | Crack the encryption on all 3 retrieved PDFs | ✅ Complete |
 | M3 – Critical Exposure | Find a further critical data exposure on the server | ✅ Complete |
 | M4 – Reporting | Write a full professional penetration testing report | ✅ Complete |
-
----
-
-🧭 Assessment Methodology
-
-The assessment followed a black-box methodology.
-
-                    START
-                      │
-                      ▼
-             Scope & Authorization
-                      │
-                      ▼
-              Reconnaissance
-                      │
-                      ▼
-               Enumeration
-                      │
-                      ▼
-             Initial Access
-                      │
-                      ▼
-          Data Discovery & Analysis
-                      │
-                      ▼
-          Security Testing / Validation
-                      │
-                      ▼
-          Critical Exposure Analysis
-                      │
-                      ▼
-             Evidence Collection
-                      │
-                      ▼
-             Risk Assessment
-                      │
-                      ▼
-         Remediation Recommendations
-                      │
-                      ▼
-              Final Report
-                      │
-                      ▼
-                     END
-
----
 
 🛠️ Tools & Technologies
 
@@ -108,7 +48,7 @@ Gobuster| Directory and resource enumeration
 ffuf| Web content discovery and fuzzing
 curl| HTTP requests and response analysis
 sqlmap| Authorized SQL injection testing
-pdf2john| PDF password hash extraction
+Networkwalks hash Calculator| PDF password hash extraction
 John the Ripper| Password security testing
 pdfcrack| Authorized PDF password testing
 ExifTool| Metadata analysis
@@ -121,56 +61,61 @@ pdftotext| Text extraction from PDF documents
 
 🔍 M1 — Reconnaissance & Initial Access
 
-Profiled the domain with WHOIS, nslookup, and WhatWeb, then enumerated directories/files with Gobuster and ffuf — had to exclude a soft-404 (HTTP 200) response length to get clean results. This led to discovering and accessing a restricted patient portal exposing 3 encrypted, downloadable pathology PDF reports.
+Profiled the domain with WHOIS, nslookup, and WhatWeb, then enumerated directories/file. This led to discovering and accessing a restricted patient portal exposing 3 encrypted, downloadable pathology PDF reports.
 
-<img width="1600" height="995" alt="1" src="https://github.com/user-attachments/assets/f9d1656e-533d-45fb-a4c4-76298ff7ff76" />
+<img width="480" height="473" alt="Whois" src="https://github.com/user-attachments/assets/c93b4050-a343-41a7-a97b-8b1958af8427" />
+
 Recon
 
 ---
 
-<img width="1600" height="880" alt="2" src="https://github.com/user-attachments/assets/b472f6f7-b35e-4da1-9471-d9814ca36245" />
+<img width="649" height="290" alt="Dnsrecon -d" src="https://github.com/user-attachments/assets/0234e928-1ade-43a4-83dc-b8d0856adf1a" />
+
 Directory Enumeration
 
 ---
 
 
 Patient portal access:
-<img width="1599" height="912" alt="WhatsApp Image 2026-10-02 at 11 19 13 PM" src="https://github.com/user-attachments/assets/b1ceeb43-4823-40fa-8403-3b635cf3638b" />
+<img width="878" height="380" alt="Lap reports" src="https://github.com/user-attachments/assets/51f3f4ea-67a9-486e-acc2-4a95cd62a8db" />
 
 
-{Full step-by-step evidence (nslookup, initial gobuster run, mobile confirmation) is in the "M1/" folder.}
+
+Full step-by-step evidence 
 
 ---
 
  ## 🔍 M2 — Password Cracking
 
-Extracted PDF hashes with `pdf2john.pl` for John the Ripper. John the Ripper returned `No password hashes loaded` across multiple wordlists despite PDF support being available.
-
-Instead of repeatedly troubleshooting the same parser issue, the testing workflow was switched to `pdfcrack`, which attacks the PDF files directly.
+Extracted PDF hashes with `(https://networkwalks.com/hash-calculator/)`with password Cracker https://networkwalks.com/password-cracker/
 
 Two PDF files were successfully tested using a small curated wordlist, while the third required a larger wordlist.
 
-<img width="1600" height="976" alt="WhatsApp Image 2026-10-02 at 11 20 12 PM" src="https://github.com/user-attachments/assets/4b16cebf-e587-489a-b501-b2bcd152a313" />
-
+<img width="721" height="407" alt="Password Cracker1" src="https://github.com/user-attachments/assets/96bc2a85-51b2-40e7-ba50-4e37123baa22" />
+<img width="679" height="385" alt="Password cracker2" src="https://github.com/user-attachments/assets/b604c845-59d7-4030-a842-2129c8f18624" />
+<img width="686" height="385" alt="Password Cracker3" src="https://github.com/user-attachments/assets/ad7fc0c5-521b-4e0c-be8e-2a59efa7b40d" />
 
 **Lesson learned:** When one password-cracking tool encounters a file-format or parser compatibility issue, switching to an alternative tool designed for the target file format can help validate the finding.
 
-_{
-Troubleshooting evidence for the John the Ripper dead-end is in
-`M2/01_pdf2john_and_john_troubleshooting.png`.
-}_
----
+Evidence of Patient Report
+<img width="692" height="436" alt="Evidence of cracked1" src="https://github.com/user-attachments/assets/a1f2d57e-e6bb-4e2b-8904-9e8d400b008f" />
+<img width="685" height="440" alt="Evidence of cracked2" src="https://github.com/user-attachments/assets/4fe85320-9aa6-4503-8209-f2b2257a5d5e" />
+<img width="684" height="438" alt="Evidence of cracked3" src="https://github.com/user-attachments/assets/5d5dc987-4096-44bd-b03a-6efad8f23a8f" />
+
 
  🔍 M3 — Critical Data Exposure
 
-Reviewed metadata ("exiftool") on the decrypted PDFs — one file contained an internal staff comment referencing a backup directory left behind after a site migration. That directory turned out to have directory listing enabled and contained a full internal database backup, exposing a complete staff table and a shareholder/equity table — the two exact data points targeted in this milestone.
+I used ExifTool to examine the metadata of the decrypted PDF files. During the review, I noticed an internal comment in one of the documents that mentioned a backup directory left behind after a website migration. I followed up on this discovery and found that directory listing was enabled, allowing access to the directory's contents. Among the files was an internal database backup containing staff records and shareholder/equity information. These were the two main data sets I was expected to identify during this stage of the assessment.
 
-<img width="1600" height="719" alt="WhatsApp Image 2026-10-02 at 11 20 39 PM" src="https://github.com/user-attachments/assets/addfdfe8-1866-4e3b-a2d5-5767bc18eeec" />
-
+<img width="407" height="281" alt="Exiftool3" src="https://github.com/user-attachments/assets/f8f54f9e-89c8-44a9-8fd5-ba84203a0960" />
+<img width="827" height="383" alt="Metadata" src="https://github.com/user-attachments/assets/15fc4c8d-1694-45f6-97c5-1271a5b6351e" />
 
 Lesson learned: Document metadata is an underrated recon surface — a single forgotten comment field can reveal a much larger security exposure.
 
-{Redacted evidence of the extracted salary/shareholder data is in "M3/02_staff_salary_and_shareholder_data_REDACTED.png"; raw proof files ("proof_directory_listing.html", "proof_file_headers.txt") are also in "M3/".}
+{Redacted evidence of the extracted salary/shareholder data 
+
+<img width="593" height="317" alt="Employee Salary" src="https://github.com/user-attachments/assets/c202b08f-011b-4758-90cd-c0cba5e9a0b0" />
+<img width="580" height="329" alt="Stakeholders&#39; Salary" src="https://github.com/user-attachments/assets/f21f7552-0e92-430e-afed-96359badcaae" />
 
 ---
 
