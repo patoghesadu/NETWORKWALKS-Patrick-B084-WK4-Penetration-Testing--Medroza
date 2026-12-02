@@ -442,6 +442,6 @@ Reconnaissance → Enumeration → Initial Access → Security Testing → Expos
 
 ---
 
-© 2026 Rutuja Medhekar | Networkwalks Cybersecurity Internship | Batch B083
+© 2026 Patrick Adu | Networkwalks Cybersecurity Internship | Batch B084
 
 
