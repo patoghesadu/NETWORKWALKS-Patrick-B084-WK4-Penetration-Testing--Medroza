@@ -141,7 +141,7 @@ The report includes:
 - Conclusion
 
 Final Reports
-[Download Penetration Testing Report (PDF)](B083_Week4_Penetration_Testing_Report_COMPLETE.pdf)
+
 
 ---
 
